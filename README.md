@@ -6,10 +6,11 @@ Research into using heartbeat theory to detect and prevent cyber attacks on netw
 ## What I did
 
 - Each robot regularly broadcasts a "heartbeat"; a missing or tampered heartbeat flags a compromised node so the rest of the swarm can respond.
-- Implementing and testing heartbeat-based monitoring on e-puck and Kilobot swarm-robotics platforms.
+- Implementing and testing heartbeat-based monitoring on a swarm of about 15 Kilobot robots.
+- Exploring new research directions, including Bluetooth communication for the Kilobots, toward a publishable paper.
 
 ## Tools
-e-puck, Kilobot, swarm robotics, cybersecurity
+Kilobot, swarm robotics, cybersecurity
 
 ## Status
 Ongoing. Code and results will be added as the research progresses.
